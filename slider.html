@@ -4,8 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="css/slider.css">
 </head>
 <body>
-    <div class="slide"></div>
+    <div class="slide">
+        <img id="slideimg" src="">
+        <button class="backward" onclick="changeslide(-1)"><</button>
+        <button class="forward" onclick="changeslide(+1)">></button>
+        
+    </div>
+
+    <div class="controls">
+  <button class="delBtn" id="deleteBtn">Delete Current Image</button>
+  <button class="addBtn" id="addBtn">Add New Image</button>
+</div>
+    <script type="text/javascript" src="js/slider.js"></script>
 </body>
 </html>

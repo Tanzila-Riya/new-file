@@ -1,0 +1,66 @@
+.slide{
+    position: relative;
+    justify-content: center;
+    height:500px;
+    width: 650px;
+    margin-left: 300px;
+    margin-top: 30px;
+    overflow: hidden;
+        background: linear-gradient(270deg, rgb(115, 163, 115),rgb(164, 164, 223));
+}
+body{
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    background: linear-gradient(270deg, rgb(115, 163, 115),rgb(164, 164, 223));
+    align-items: center;
+}
+#slideimg{
+    height: 500px;
+    width: 650px;
+
+    justify-content: center;
+}
+.backward,.forward{
+    position: absolute;
+    cursor: pointer;
+    top: 50%;
+    background-color: transparent;
+    border: none;
+    transition:background-color 0.3s ease;
+}
+
+.backward{
+    left: -5px;
+}
+.forward{
+ right:-5px;
+}
+.controls{
+    justify-items: center;
+    margin-left: 300px;
+    margin-top: 20px;
+}
+#deleteBtn{
+    background-color: rgb(145, 110, 177);
+    color:white;
+    border:1px,inset;
+    border-radius: 3px;
+    border-color: cadetblue;
+    height: 30px;
+    margin-right: 200px;
+    margin-left: 50px;
+}
+#deleteBtn:hover, #addBtn:hover{
+    background-color: white;
+    color: black;
+}
+#addBtn{
+    background-color: rgb(145, 110, 177);
+    color:white;
+    border:1px,outset;
+    border-radius: 3px;
+    border-color: cadetblue;
+    height: 30px;
+    margin-left: 100px;
+}
