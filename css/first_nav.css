@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  padding: 0;
+  
+  scroll-padding-top: 90px;
+}
+div{
+  scroll-margin-top: 90px;
+}
+.ty{
+    background-image: url(/final_exam_prep/images/back.jpeg);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+}
+
+.nav, .nav2 {
+  position: sticky !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+
+.nav {
+  background-color: rgb(9, 120, 83);   
+  height: 50px;
+  font-size: 2.7vh;
+}
+
+
+.nav2 {
+  background-color: rgb(126, 130, 129); 
+  height: 90px;
+  font-size: 3vh;
+}
+
+/* Left section (logo) */
+.left, .left1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Right section (links) */
+.right, .right1 {
+  display: flex;
+  gap: 2rem;
+}
+
+/* General link styles */
+.nav a, .nav2 a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+/* Only nav2 links should show icons with spacing */
+.nav2 a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Hover effects */
+.nav a:hover {
+  color: chocolate;
+}
+.nav2 a:hover {
+  color: yellow;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    margin-left: 12px;
+    margin-right: 12px;
+
+}
+.uop{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+          height: 300px;
+          
+}
+.des{
+    width: 50%;
+}
+h5{
+    color:blue;
+}
+h1{
+    color:wheat;
+}
+.card {
+    align-items: center;
+    margin-left: 12px;
+   
+    width: 300px;
+}
+.card-body1,
+.card-body2,.card-body3,.card-body4{
+    margin-top: 12px;
+    height: 250px;
+}
+.card-body1{
+    background-color: rgb(100, 156, 44);
+}
+.card-body2{
+     background-color: rgb(102, 169, 35);
+}
+.card-body3{
+     background-color: rgb(105, 185, 25);
+}
+.card-body4{
+     background-color: rgb(124, 235, 13);
+}
